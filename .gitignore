@@ -1,0 +1,40 @@
+# --- Core project files ----------------------------------------------------
+db.sqlite3                # local SQLite database
+.pytest_cache/            # pytest cache (already present)
+*.pyc                     # compiled Python files
+__pycache__/              # Python byte‑code cache
+*.pyo                     # optimized byte‑code
+
+# --- Virtual environment ---------------------------------------------------
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# --- Environment variables -------------------------------------------------
+.env                     # dotenv files (often contain secrets)
+.env.*                   # any additional env files
+
+# --- Static & media assets -------------------------------------------------
+staticfiles/              # collected static files (run by collectstatic)
+media/                    # uploaded user files (if stored locally)
+
+# --- IDE / editor specific -----------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- OS / system files ----------------------------------------------------
+.DS_Store                 # macOS Finder metadata
+Thumbs.db                 # Windows thumbnail cache
+
+# --- Test / coverage ------------------------------------------------------
+.coverage
+htmlcov/
+.coverage.*
+
+# --- Miscellaneous --------------------------------------------------------
+*.log                     # log files
+*.sqlite3‑journal         # SQLite journal files
